@@ -27,11 +27,8 @@ Synapse connects students who are learning tech skills with local businesses tha
 |---|---|
 | `flask_app.py` | The main Flask app: models, routes, auth, project board, and the `/match` endpoint |
 | `lambda_function.py` | AWS Lambda handler that sends the application emails over SMTP |
-| `match_projects.py` | See the note below |
 | `templates/` | Page templates; `templates/unit1/` holds the Unit 1 lessons and quiz |
 | `static/` | Stylesheet, logo, and favicon |
-
-> **Note on `match_projects.py`:** `flask_app.py` imports a `match()` function from `match_projects.py`, but that file currently holds an older copy of the Flask app itself and doesn't define `match()`. To run the app, either add the Gemini matching function (`match(api_key, project_data, students) -> str`) to `match_projects.py` or remove the import and the `/match` route.
 
 ## Running locally
 

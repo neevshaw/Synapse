@@ -11,7 +11,7 @@ import json
 import random
 
 
-project_folder = os.path.expanduser('~/mysite')  # PythonAnywhere project folder containing .env
+project_folder = os.path.expanduser('~/mysite')
 load_dotenv(os.path.join(project_folder, '.env'))
 LAMBDA_FUNCTION_URL = os.getenv('LAMBDA')
 
@@ -424,7 +424,6 @@ app.User = User
 
 @app.cli.command()
 def init_db_command():
-    """Create any missing database tables."""
     with app.app_context():
         db.create_all()
         print('Initialized the database.')
